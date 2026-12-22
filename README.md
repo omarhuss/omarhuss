@@ -14,10 +14,10 @@ Nearly all of my code is in private repositories, so this page is about the deci
 ### A few decisions I've made
 
 **I moved two native apps onto one codebase, and releases never stopped.**<br>
-A US consumer fintech had an iOS app in Swift and a separate Android app in Kotlin. Freezing releases for a rewrite wasn't an option, so I moved both onto one Flutter codebase piece by piece, by hand. The app has 200k+ active users today, and the company's annual revenue has grown from $1M to $4M+ while I've been the lead engineer on the app. [How I did it](https://omarhussein.com/blog/swift-and-kotlin-to-one-flutter-codebase)
+A US consumer fintech had an iOS app in Swift and a separate Android app in Kotlin. Freezing releases for a rewrite wasn't an option, so we built one Flutter app next to them, and it replaced both. I wrote most of it, by hand. The app has 200k+ active users today, and the company's annual revenue has grown from $1M to $4M+ while I've been the lead engineer on the app. [How I'd do it today](https://omarhussein.com/blog/swift-and-kotlin-to-one-flutter-codebase)
 
 **I started session handover and built it: scan a QR code, and your Claude or Codex session moves over.**<br>
-Cosyra puts AI coding agents on your phone, and it's client work. I architected how the terminal and the backend talk, and the chat end to end, and I built most of the chat. I ran the backend and led the front-end team of three, and the wider team built the rest. It's live on both stores. Go was new to me, and my first PR shipped on day one. [Read the case study](https://omarhussein.com/work/cosyra)
+Cosyra puts AI coding agents on your phone, and it's client work. I architected how the terminal and the backend talk, and the chat end to end, and I built most of the chat. I ran the backend and led the front-end team of three, and the wider team built the rest. It's live on both stores. Go was new to me when I joined. [Read the case study](https://omarhussein.com/work/cosyra)
 
 **I built the core modules once, as a shared package, and four apps were built on it.**<br>
 Jawahr is a hiring app, Ozee is salon and spa booking, Waqfy was a government project for donating to nonprofits, and QSalary is earned-wage access.
